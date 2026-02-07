@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Quicksand:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --background: 340 80% 95%;
+    --foreground: 340 60% 20%;
+
+    --card: 340 70% 97%;
+    --card-foreground: 340 60% 20%;
+
+    --popover: 340 70% 97%;
+    --popover-foreground: 340 60% 20%;
+
+    --primary: 345 80% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 340 60% 90%;
+    --secondary-foreground: 340 60% 25%;
+
+    --muted: 340 40% 92%;
+    --muted-foreground: 340 30% 50%;
+
+    --accent: 0 75% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 340 50% 85%;
+    --input: 340 50% 85%;
+    --ring: 345 80% 55%;
+
+    --radius: 1rem;
+
+    --romantic-deep: 0 60% 25%;
+    --romantic-deep-foreground: 0 0% 100%;
+    --romantic-glow: 345 100% 65%;
+    --heart-pink: 340 80% 65%;
+    --heart-red: 0 75% 50%;
+    --love-gradient: linear-gradient(135deg, hsl(345, 80%, 55%), hsl(0, 75%, 50%));
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 0 60% 8%;
+    --foreground: 340 80% 95%;
+    --card: 0 50% 12%;
+    --card-foreground: 340 80% 95%;
+    --primary: 345 80% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 40% 18%;
+    --secondary-foreground: 340 80% 90%;
+    --muted: 0 30% 15%;
+    --muted-foreground: 340 40% 65%;
+    --accent: 0 75% 50%;
+    --accent-foreground: 0 0% 100%;
+    --border: 0 40% 20%;
+    --input: 0 40% 20%;
+    --ring: 345 80% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Quicksand', sans-serif;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Dancing Script', cursive;
+  }
+}
+
+@layer utilities {
+  .font-romantic {
+    font-family: 'Dancing Script', cursive;
+  }
+
+  .font-body {
+    font-family: 'Quicksand', sans-serif;
+  }
+
+  .text-gradient-love {
+    background: linear-gradient(135deg, hsl(345, 80%, 55%), hsl(0, 75%, 50%));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-romantic-deep {
+    background: linear-gradient(135deg, hsl(0, 60%, 15%), hsl(340, 50%, 20%), hsl(0, 55%, 22%));
+  }
+
+  .glow-heart {
+    text-shadow: 0 0 20px hsl(345, 100%, 65%), 0 0 40px hsl(345, 100%, 65%, 0.5), 0 0 60px hsl(0, 75%, 50%, 0.3);
+  }
+
+  .shadow-glow-pink {
+    box-shadow: 0 0 15px hsl(345, 80%, 55%, 0.4), 0 0 30px hsl(345, 80%, 55%, 0.2);
+  }
+
+  .shadow-glow-red {
+    box-shadow: 0 0 15px hsl(0, 75%, 50%, 0.5), 0 0 30px hsl(0, 75%, 50%, 0.3);
+  }
+}
